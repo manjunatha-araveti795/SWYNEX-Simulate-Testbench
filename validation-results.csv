@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input (supplied case T08),1,Pending simulator run,PENDING,Run testbench and capture actual output.
+T02,Missing input (synthetic pre-simulation check),Reject missing required input,Documented: reject before driving 1-bit RTL input,DOCUMENTED,A missing CSV field is not a valid 1-bit logic value.
+T03,Constraint violation (synthetic pre-simulation check),"Reject value 2 outside {0,1}",Documented: reject before driving 1-bit RTL input,DOCUMENTED,A 1-bit RTL port cannot represent integer 2.

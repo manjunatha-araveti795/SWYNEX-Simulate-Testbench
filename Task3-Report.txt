@@ -1,0 +1,7 @@
+SWYNEX VLSI DESIGN INTERNSHIP — TASK 3: SIMULATE TESTBENCH
+
+A Verilog testbench is provided to apply all 16 supplied practice-data records to the digital controller and compare output_y with expected_output.
+
+Logic: output_y = ~reset & enable & input_a & input_b. Assumptions: active-high synchronous reset; rising-edge sampling; 10 ns testbench clock period (chosen for simulation convenience).
+
+Run the testbench in Vivado. T01 remains pending until the simulator output is captured. Missing and non-binary inputs are documented as pre-simulation data-validation cases. Do not claim simulator PASS without observed evidence.
